@@ -1,0 +1,12 @@
+{
+  "name": "tide-lab",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node scripts/check.cjs",
+    "test:browser": "node scripts/check.cjs --browser"
+  },
+  "devDependencies": {
+    "playwright-core": "1.63.0"
+  }
+}
